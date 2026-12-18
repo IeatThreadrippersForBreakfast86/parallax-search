@@ -31,7 +31,12 @@ Parallax does not copy, filter, or proxy results. It builds each engine's own se
 ```text
 src/
   App.tsx                  Search flow, hero, dock, history, shortcuts
-  index.css                Design tokens, layout, components, responsive rules
+  index.css                Stylesheet entry point (imports styles/*)
+  styles/
+    base.css               Design tokens, base rules, header, hero, composer
+    panels.css             Orbit panel, engine picker, how-it-works, footer, dock
+    dialog.css             Dispatch report dialog and keyframes
+    responsive.css         Breakpoints and reduced-motion rules
   data/engines.ts          Engine catalog, URL builders, presets
   components/
     EngineSection.tsx      Engine picker, presets, filters
