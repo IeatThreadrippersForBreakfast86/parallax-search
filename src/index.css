@@ -1,0 +1,5 @@
+/* Parallax stylesheet entry point. Order matters: tokens and base rules come first. */
+@import './styles/base.css';
+@import './styles/panels.css';
+@import './styles/dialog.css';
+@import './styles/responsive.css';
